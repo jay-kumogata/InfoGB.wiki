@@ -30,4 +30,15 @@ v0.5Jをリリースしました．
 よく覚えていません．
 Cygwin(Mingw)のGCC向けのMakefileを書いたので，どこかでGitHubに上げておきます．
 
+### 2023-11-08
+
+20年位前に作っていたエミュレータのスクリーンショットです．
+Amiga PowerPC向けの実装（GBE）を，Win32に移植したものです．
+週末に，Win32のコードを実装していた頃が懐かしいです．
+
+![](https://github.com/jay-kumogata/InfoGB/blob/master/screenshots/RPN01.png)
+![](https://github.com/jay-kumogata/InfoGB/blob/master/screenshots/SOUND01.png)
+![](https://github.com/jay-kumogata/InfoGB/blob/master/screenshots/SPACE01.png)
+![](https://github.com/jay-kumogata/InfoGB/blob/master/screenshots/SPRITE01.png)
+
 以上
