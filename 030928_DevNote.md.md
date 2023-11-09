@@ -59,4 +59,15 @@ Amiga PowerPC向けの実装（GBE）を，Win32に移植したものです．
 ![](https://github.com/jay-kumogata/InfoGB/blob/master/screenshots/SPACE01.png)
 ![](https://github.com/jay-kumogata/InfoGB/blob/master/screenshots/SPRITE01.png)
 
+### 2023-11-09
+
+20 years ago, I developed a Gameboy emulator. 
+Yesterday, I recompile the source code. 
+It works fine, sound is strange a little. 
+Development notes with some screen shots is [here](https://github.com/jay-kumogata/InfoGB/wiki/030928_DevNote.md). 
+
+![](https://github.com/jay-kumogata/InfoGB/blob/master/screenshots/TEST01.png)
+![](https://github.com/jay-kumogata/InfoGB/blob/master/screenshots/TEST02.png)
+![](https://github.com/jay-kumogata/InfoGB/blob/master/screenshots/TEST03.png)
+
 以上
